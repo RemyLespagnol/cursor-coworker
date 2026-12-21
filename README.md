@@ -158,3 +158,7 @@ The initial Claude experiment used unrestricted permissions inside disposable cl
 ## License
 
 MIT
+
+## Delivery
+
+Tickets of this repository can be delivered by fleet from a hub.
